@@ -12,9 +12,9 @@
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?logo=windows&logoColor=white)
 ![Privacy](https://img.shields.io/badge/data-stays%20on%20your%20PC-2E74B5)
 
-**[⬇ Download Calendar Widget for Windows](https://github.com/ronahari100/calendar-widget/releases/latest/download/CalendarWidget.zip)**
+**[⬇ Download Calendar Widget for Windows](https://github.com/ronahari100/CalendarWidget/releases/latest/download/CalendarWidget.zip)**
 
-[Website](https://ronahari100.github.io/calendar-widget/) · [Releases](https://github.com/ronahari100/calendar-widget/releases)
+[Website](https://ronahari100.github.io/CalendarWidget/) · [Releases](https://github.com/ronahari100/CalendarWidget/releases)
 
 <img src="screenshot.png" width="380" alt="Calendar Widget on the desktop">
 
@@ -39,7 +39,7 @@ Calendar Widget sits on your desktop, behind your windows, and shows what's comi
 
 **Requirements:** Windows 10 or 11. Python is installed automatically if it's missing.
 
-1. [Download `CalendarWidget.zip`](https://github.com/ronahari100/calendar-widget/releases/latest/download/CalendarWidget.zip) and extract it to a permanent folder (for example `Documents\CalendarWidget`). Don't run it from inside the zip.
+1. [Download `CalendarWidget.zip`](https://github.com/ronahari100/CalendarWidget/releases/latest/download/CalendarWidget.zip) and extract it to a permanent folder (for example `Documents\CalendarWidget`). Don't run it from inside the zip.
 2. Double-click **`install.bat`**. It installs the required packages, starts the widget and turns on autostart with Windows. If Python wasn't installed yet, it installs it first; then run `install.bat` again. If Windows SmartScreen appears, click "More info" → "Run anyway".
 3. The settings window opens. Add your calendars:
    in [Google Calendar settings](https://calendar.google.com/calendar/r/settings), click a calendar → "Integrate calendar" → copy **"Secret address in iCal format"** and paste it into the widget. Repeat for each calendar you want to see. Outlook calendars work too: publish the calendar and copy its ICS link.
