@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calendar Widget</title>
+<meta name="description" content="Calendar Widget: a transparent Windows desktop widget that shows your Google Calendar, with Hebrew dates.">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap row"><a class="brand" href="./"><img src="icon.png" alt="" width="28" height="28">Calendar Widget</a>
+  <nav><a href="#install">התקנה</a><a href="#privacy">פרטיות</a><a href="#en">English</a></nav></div></header>
+<main class="wrap">
+  <section class="hero">
+    <h1>Calendar Widget</h1>
+    <p class="lead">היומן שלך על שולחן העבודה. שקוף, שקט ותמיד מול העיניים.</p>
+    <p><a class="dl" href="https://github.com/ronahari100/calendar-widget/releases/latest/download/CalendarWidget.zip">⬇ הורדה ל-Windows</a></p>
+    <p class="muted small-note">חינם · Windows 10/11 · <a href="#install">הוראות התקנה</a></p>
+  </section>
+
+  <div class="shot"><img src="screenshot.png" alt="הווידגט על שולחן העבודה" width="460" height="680"></div>
+
+  <section class="grid">
+    <div class="card"><h3>כל היומנים במקום אחד</h3><p>Google Calendar, Outlook או כל יומן עם קישור iCal. לכל יומן צבע משלו.</p></div>
+    <div class="card"><h3>תאריך עברי</h3><p>ליד כל יום מופיע התאריך העברי, עם שמות ימים בעברית ופריסה מימין לשמאל.</p></div>
+    <div class="card"><h3>רואים מה עכשיו</h3><p>הפגישה שקורית עכשיו מודגשת, מה שעבר מתעמעם, והווידגט חוזר לבד ל"היום". גוללים למעלה כדי לראות ימים קודמים.</p></div>
+    <div class="card"><h3>לא מפריע</h3><p>יושב מאחורי החלונות (או תמיד מעליהם, אם תרצה), עולה עם Windows ועובד גם בלי אינטרנט, מהעותק האחרון.</p></div>
+  </section>
+
+  <section class="card" id="install">
+    <h2>התקנה</h2>
+    <p><b>צריך:</b> Windows 10 או 11. אם אין Python במחשב, הוא מותקן אוטומטית.</p>
+    <ol>
+      <li><a href="https://github.com/ronahari100/calendar-widget/releases/latest/download/CalendarWidget.zip">מורידים את CalendarWidget.zip</a> ומחלצים לתיקייה קבועה (למשל <code>מסמכים\CalendarWidget</code>). לא להריץ מתוך ה-zip.</li>
+      <li>לוחצים פעמיים על <b>install.bat</b>. הוא מתקין את מה שצריך, מפעיל את הווידגט ומגדיר שיעלה עם Windows. אם Python הותקן עכשיו, מריצים את install.bat שוב. אם מופיעה אזהרת SmartScreen: „מידע נוסף” ← „הפעל בכל זאת”.</li>
+      <li>נפתח חלון ההגדרות. ב<a href="https://calendar.google.com/calendar/r/settings">הגדרות Google Calendar</a> לוחצים על היומן ← „שילוב היומן” ← מעתיקים את „כתובת סודית בפורמט iCal” ומדביקים בווידגט. חוזרים על זה לכל יומן.</li>
+    </ol>
+    <p class="muted">גוררים את הווידגט כדי להזיז, גוררים קצה או פינה כדי לשנות גודל. לחיצה ימנית פותחת רענון, הגדרות, „תמיד מעל”, הפעלה עם Windows ויציאה. להסרה: מריצים את uninstall.bat, יוצאים מהווידגט ומוחקים את התיקייה.</p>
+  </section>
+
+  <section class="card" id="privacy">
+    <h2>פרטיות</h2>
+    <p>לווידגט אין שרת, אין חשבון ואין איסוף נתונים. הוא מוריד את היומנים ישירות מ-Google (או מספק היומן שלך), <b>לקריאה בלבד</b>, ושומר עותק במחשב שלך כדי לעבוד גם בלי אינטרנט. הקישורים וההגדרות נשמרים רק ב-<code>%APPDATA%\CalendarWidget</code>.</p>
+    <p class="muted">הכתובת הסודית בפורמט iCal היא כמו סיסמה: מי שיש לו אותה יכול לקרוא את היומן. אל תשתף אותה. אם היא דלפה, אפשר לאפס אותה בהגדרות Google Calendar.</p>
+  </section>
+
+  <section class="card en" id="en" dir="ltr" lang="en">
+    <h2>About Calendar Widget</h2>
+    <p>Calendar Widget is a free, transparent desktop widget for Windows 10/11 that shows your upcoming events from Google Calendar, Outlook or any iCal calendar, with Hebrew dates and a right-to-left Hebrew interface. It reads your calendars' iCal feeds <b>read-only</b>, never changes them, and has no servers or accounts: your calendar links and settings stay on your computer. Download the zip, run <code>install.bat</code>, and paste your calendar's "Secret address in iCal format". More details on <a href="https://github.com/ronahari100/calendar-widget">GitHub</a>.</p>
+  </section>
+</main>
+<footer class="wrap foot">Calendar Widget · <a href="https://github.com/ronahari100/calendar-widget">GitHub</a> · <a href="https://github.com/ronahari100/calendar-widget/issues">יצירת קשר</a> · <a href="https://www.linkedin.com/in/ron-nahari-591b053a1/">LinkedIn</a></footer>
+</body>
+</html>
